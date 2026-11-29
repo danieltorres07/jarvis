@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 4356cfaa-0833-4a03-bc76-4f241de56158
-  modified: 2026-11-26T16:00:09.025Z
+  modified: 2026-11-29T20:27:20.036Z
 ---
 
 Criada 26/11/2026 pro Encontro Secreto: Daniel mostra o sistema completo (portal) na demo e depois o CRM; participantes testam SÓ o CRM por 15 dias (opção A), num ambiente de teste único (ainda a montar). Sistema completo não é oferecido: é vitrine pra gerar desejo de "desenvolver um pra mim".
@@ -17,6 +17,7 @@ Criada 26/11/2026 pro Encontro Secreto: Daniel mostra o sistema completo (portal
 - Gatilho sync_lead_facebook_to_crm cria cartão a cada lead de anúncio: popular.py desliga ele durante a carga.
 - Projeto Vercel novo precisa framework=nextjs (sem isso o middleware sobe cru e dá 500).
 
+- 29/11 (Daniel pediu): mês atual = R$ 103.847 (número quebrado) com meta de 100k (meta batida, supermeta 120k).
 - v2 (26/11): popular.py gera 3 meses (50k/80k/110k, mês atual chega nos 110k até dia 28), ticket ~2.340, 92% fechamento pós-consulta, 12 clientes com recompra; CRM só Novos Leads/Jornada Pós/Recuperação (outros arquivados); todo paciente com WhatsApp 31999999999 (botão do cartão abre wa.me com a msg da etapa). Logo/nome Harmo no menu FICA (Daniel decidiu). Rodar popular.py de novo no domingo 29/11 antes da live.
 
 PARTICIPANTES (MUDOU 26/11, Daniel: "exatamente o CRM que eu uso"): entram NA PRÓPRIA HARMO DEMO com login de equipe paginas_permitidas=["crm"] (só a área CRM: painel CRM, atendimento, funis, tarefas, chamar hoje, metas, anúncios, análise, gerenciar funis). Login em https://harmo-demo.vercel.app/equipe/login. Portal ganhou AVISO_TESTE (faixa no topo) e ACESSO_EQUIPE_ATE (equipe para de entrar depois de 14/12), commit 4f2efc5, só ativos no projeto harmo-demo. Logins: /usr/bin/python3 ~/Daniel Torres/volo/harmo-demo/acessos_encontro.py (lê funil Encontro Secreto do portal, cria login @encontro.example.com, gera acessos-encontro.html com botão wa.me + mensagem; senhas em acessos-encontro.json 0600). popular.py preserva esses logins, MAS apaga os dados: depois de mandar os acessos, NÃO rodar popular.py de novo (participantes perdem o que mexeram). Clínica Demo (crm-clinicas) ficou com a versão Jarvis publicada mas NÃO é mais usada pros participantes.
