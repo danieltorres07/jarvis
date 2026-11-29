@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 4356cfaa-0833-4a03-bc76-4f241de56158
-  modified: 2026-11-29T20:27:20.036Z
+  modified: 2026-11-29T20:45:36.643Z
 ---
 
 Criada 26/11/2026 pro Encontro Secreto: Daniel mostra o sistema completo (portal) na demo e depois o CRM; participantes testam SÓ o CRM por 15 dias (opção A), num ambiente de teste único (ainda a montar). Sistema completo não é oferecido: é vitrine pra gerar desejo de "desenvolver um pra mim".
@@ -17,6 +17,7 @@ Criada 26/11/2026 pro Encontro Secreto: Daniel mostra o sistema completo (portal
 - Gatilho sync_lead_facebook_to_crm cria cartão a cada lead de anúncio: popular.py desliga ele durante a carga.
 - Projeto Vercel novo precisa framework=nextjs (sem isso o middleware sobe cru e dá 500).
 
+- 29/11 tambem: origem dos leads na proporcao real do portal (trafego 43, indicacao 22, whatsapp 12, instagram 12, outro 8, social 3); agenda com dias "longos" (70%, min 60 min) e "corridos"; 24 conversas no Atendimento (atendimento_conversas so aceita aberta/resolvida); avisos ficticios do escritorio (Otavio/Bia/Helena/sistema) + otavio_analises. Backup antes disso: popular_antes_2911.py. Card Faturamento do painel ganhou anel de meta (commit b75e7e5, vale no real tambem).
 - 29/11 (Daniel pediu): mês atual = R$ 103.847 (número quebrado) com meta de 100k (meta batida, supermeta 120k).
 - v2 (26/11): popular.py gera 3 meses (50k/80k/110k, mês atual chega nos 110k até dia 28), ticket ~2.340, 92% fechamento pós-consulta, 12 clientes com recompra; CRM só Novos Leads/Jornada Pós/Recuperação (outros arquivados); todo paciente com WhatsApp 31999999999 (botão do cartão abre wa.me com a msg da etapa). Logo/nome Harmo no menu FICA (Daniel decidiu). Rodar popular.py de novo no domingo 29/11 antes da live.
 
