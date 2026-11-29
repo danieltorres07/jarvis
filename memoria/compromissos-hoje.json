@@ -1,15 +1,7 @@
 {
-  "atualizado_em": "2026-11-27T09:53:52.550Z",
-  "data": "2026-11-27",
-  "compromissos": [
-    {
-      "titulo": "Unha",
-      "data": "2026-11-27",
-      "hora_inicio": "09:30:00",
-      "hora_fim": "11:00:00",
-      "observacoes": null
-    }
-  ],
+  "atualizado_em": "2026-11-29T09:53:52.583Z",
+  "data": "2026-11-29",
+  "compromissos": [],
   "tarefas_pendentes": [
     {
       "titulo": "Plano de Comissionamento Comercial",
