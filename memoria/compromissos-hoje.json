@@ -1,7 +1,15 @@
 {
-  "atualizado_em": "2026-11-29T09:53:52.583Z",
-  "data": "2026-11-29",
-  "compromissos": [],
+  "atualizado_em": "2026-11-30T09:53:52.719Z",
+  "data": "2026-11-30",
+  "compromissos": [
+    {
+      "titulo": "Chamar Arthur - 31 996968234",
+      "data": "2026-11-30",
+      "hora_inicio": "10:00:00",
+      "hora_fim": "10:16:00",
+      "observacoes": null
+    }
+  ],
   "tarefas_pendentes": [
     {
       "titulo": "Plano de Comissionamento Comercial",
