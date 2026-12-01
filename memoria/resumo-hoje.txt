@@ -1,30 +1,32 @@
-DATA: 2026-11-28
+DATA: 2026-12-01
 
-STATUS — 28/11/2026
+STATUS — 01/12/2026
 
 📅 Agenda de hoje
-- 08:00–11:00 Aula yoga rennova (Sistema da Clínica, arquivo atualizado hoje)
-- Google Calendar: sem nenhum evento hoje
+- 05:30 Devocional LGND
+- 09:00 Reunião Vini
+- 09:30 Enviar Leads Tráfego (passar leads de formulário pra Victória)
+- 17:00 Análise de Métricas (ver número do dia anterior com a Victória)
+- Sistema da Clínica: arquivo tá atualizado mas não tem nenhum compromisso extra registrado hoje
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
-- Conferir origem de leads
 - Transferência Kwid
 - Termos ao fechar orçamento
 - Contrato ao fechar orçamento, com assinatura digital
 
 📧 E-mails que precisam de você
-- Nenhum e-mail de pessoa real pendente hoje. As 41 não lidas de ontem/hoje são tudo newsletter e promoção (Black Friday, Cyber Monday, viagem, etc.)
+- Nenhum e-mail de pessoa real pendente hoje. Caixa só tem newsletter, promoção e notificação automática (Aliexpress, Avast, Latam, Atlassian, Google Cloud etc.)
 
 🟢 Ativo agora
-- Encontro Secreto (Método Láureo): evento online grátis domingo 29/11 às 20h no Meet, com Linda e Matheus Cabral. LP no ar, grupo de WhatsApp criado, Harmo Demo pronta pra mostrar o sistema. Falta rodar o popular.py de novo no domingo antes da live.
-- Escritório Virtual: no ar desde 26/11, vigiando a cada 5 min. Otávio sinalizou que a Clara (IA) tá sem resposta registrada desde 20/11 e um anúncio com 13 conversas gerou só 1 lead entre 20 e 25/11 — ainda não investigado.
-- Perfil Instagram: decisão de 24/11 de sair do nicho só de clínica/HOF e falar com empresas em geral que vendem (serviço ou produto).
-- Direct do Instagram com IA (clínica da Linda): App Review enviado pro Meta em 24/11, esperando aprovação pra liberar pra terceiros.
+- Escritório virtual (portal Harmo): no ar, Otávio rodando análise 7h/15h. Achou que a Clara (IA) tá sem resposta registrada desde 20/11 e ainda não foi investigado.
+- Harmo Demo / CRM do Encontro Secreto: participantes testando o CRM até 14/12, login liberado.
+- Demo Regulariza Imob: pronta em ambiente local, apresentação pro cliente marcada pra amanhã (02/12).
 
 ⏸️ Pausado
-- Follow-up automático via WhatsApp (Meta Cloud API): parado desde 28/07 esperando você fazer a Business Verification e a configuração no Meta Business.
+- Follow-up automático WhatsApp (sequência via Meta Cloud API): parado desde 28/07, sem motivo detalhado na memória.
 
 ⚠️ Precisa de você
-- O achado do Otávio (Clara sem resposta desde 20/11 e anúncio com 13 conversas / 1 lead) ainda não foi investigado — vale dar uma olhada.
-- Relatório CEO diário/semanal: foi pedido em 19/10 e ainda não foi construído.
+- Publicar a Demo Regulariza Imob na Vercel só com seu ok explícito — ainda não foi publicada.
+- Decidir o que fazer com a Clara sem resposta desde 20/11 (achado do Otávio, ainda sem ação).
+- As 4 tarefas pendentes do Painel listadas acima.
