@@ -1,32 +1,31 @@
-DATA: 2026-12-01
+DATA: 2026-12-02
 
-STATUS — 01/12/2026
+STATUS — 02/12/2026
 
 📅 Agenda de hoje
-- 05:30 Devocional LGND
-- 09:00 Reunião Vini
-- 09:30 Enviar Leads Tráfego (passar leads de formulário pra Victória)
-- 17:00 Análise de Métricas (ver número do dia anterior com a Victória)
-- Sistema da Clínica: arquivo tá atualizado mas não tem nenhum compromisso extra registrado hoje
+- 09:30 Enviar Leads Tráfego (mandar leads de formulário pra Victória)
+- 10:00 Visita Randel (Harmo Clinic)
+- 17:00 Análise de Métricas
+- O arquivo da clínica (compromissos-hoje.json) tá atualizado de hoje, mas não trouxe nenhum compromisso extra do Sistema da Clínica
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
+- Finalizar contrato automático após orçamento fechado (Aba Diagnóstico no Claude)
 - Transferência Kwid
 - Termos ao fechar orçamento
-- Contrato ao fechar orçamento, com assinatura digital
 
 📧 E-mails que precisam de você
-- Nenhum e-mail de pessoa real pendente hoje. Caixa só tem newsletter, promoção e notificação automática (Aliexpress, Avast, Latam, Atlassian, Google Cloud etc.)
+- Nenhum. Vi 29 não lidos de hoje, mas são tudo automático/propaganda (Spotify, Google Workspace, AliExpress, LinkedIn vagas, Vercel, Hostinger, Itaú pesquisa, Latam, Copart etc). Nenhum veio de uma pessoa te escrevendo direto
 
 🟢 Ativo agora
-- Escritório virtual (portal Harmo): no ar, Otávio rodando análise 7h/15h. Achou que a Clara (IA) tá sem resposta registrada desde 20/11 e ainda não foi investigado.
-- Harmo Demo / CRM do Encontro Secreto: participantes testando o CRM até 14/12, login liberado.
-- Demo Regulariza Imob: pronta em ambiente local, apresentação pro cliente marcada pra amanhã (02/12).
+- Harmo Demo: vitrine do sistema pro pessoal do Encontro Secreto, CRM liberado pros participantes testarem até 14/12
+- Escritório virtual: Fase 1 no ar (Otávio avisando às 7h e 15h), falta a Fase 2 (ordem livre + ponte com o Claude Code no Mac)
+- Direct do Instagram da Linda + IA: construído, esperando a Meta aprovar o App Review que você mandou em 24/11
+- Perfil @danieltorres.b: mudou de foco, saiu de clínica/HOF e foi pra empresas em geral que vendem (decidido 24/11)
 
 ⏸️ Pausado
-- Follow-up automático WhatsApp (sequência via Meta Cloud API): parado desde 28/07, sem motivo detalhado na memória.
+- Follow-up automático por WhatsApp (Meta Cloud API): parado desde 28/07, esperando você terminar a parte burocrática da Meta (Business Verification, templates etc)
 
 ⚠️ Precisa de você
-- Publicar a Demo Regulariza Imob na Vercel só com seu ok explícito — ainda não foi publicada.
-- Decidir o que fazer com a Clara sem resposta desde 20/11 (achado do Otávio, ainda sem ação).
-- As 4 tarefas pendentes do Painel listadas acima.
+- Achei nas minhas anotações uma apresentação/demo marcada pra hoje (02/12) com a Regulariza Imob, mas ela NÃO aparece no seu Google Calendar. Vale conferir se ainda tá de pé
+- As 4 tarefas do Painel Daniel seguem sem mexer
