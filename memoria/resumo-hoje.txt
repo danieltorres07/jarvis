@@ -1,10 +1,9 @@
-DATA: 2026-12-02
+DATA: 2026-12-03
 
-STATUS — 02/12/2026
+STATUS — 03/12/2026
 
 📅 Agenda de hoje
 - 09:30 Enviar Leads Tráfego (mandar leads de formulário pra Victória)
-- 10:00 Visita Randel (Harmo Clinic)
 - 17:00 Análise de Métricas
 - O arquivo da clínica (compromissos-hoje.json) tá atualizado de hoje, mas não trouxe nenhum compromisso extra do Sistema da Clínica
 
@@ -15,7 +14,7 @@ STATUS — 02/12/2026
 - Termos ao fechar orçamento
 
 📧 E-mails que precisam de você
-- Nenhum. Vi 29 não lidos de hoje, mas são tudo automático/propaganda (Spotify, Google Workspace, AliExpress, LinkedIn vagas, Vercel, Hostinger, Itaú pesquisa, Latam, Copart etc). Nenhum veio de uma pessoa te escrevendo direto
+- Nenhum. Vi 22 não lidos de hoje, mas são tudo automático/propaganda (Spotify, Google Calendar, AliExpress, LinkedIn vagas, Booking, Livelo, Skool, Daz3D, Avast, Copart, Simon, Pinterest, Globoplay, Azul, Vivo, Operand). Nenhum veio de uma pessoa te escrevendo direto
 
 🟢 Ativo agora
 - Harmo Demo: vitrine do sistema pro pessoal do Encontro Secreto, CRM liberado pros participantes testarem até 14/12
@@ -27,5 +26,6 @@ STATUS — 02/12/2026
 - Follow-up automático por WhatsApp (Meta Cloud API): parado desde 28/07, esperando você terminar a parte burocrática da Meta (Business Verification, templates etc)
 
 ⚠️ Precisa de você
-- Achei nas minhas anotações uma apresentação/demo marcada pra hoje (02/12) com a Regulariza Imob, mas ela NÃO aparece no seu Google Calendar. Vale conferir se ainda tá de pé
+- A demo da Regulariza Imob tava marcada pra ontem (02/12), mas não achei nenhuma atualização depois disso nas minhas anotações. Vale conferir se a apresentação aconteceu e como foi
 - As 4 tarefas do Painel Daniel seguem sem mexer
+- Direct do Instagram: só esperar a Meta aprovar o App Review, não depende de ação sua agora
