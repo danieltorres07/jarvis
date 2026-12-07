@@ -1,10 +1,11 @@
-DATA: 2026-12-05
+DATA: 2026-12-07
 
-STATUS — 05/12/2026
+STATUS — 07/12/2026
 
 📅 Agenda de hoje
-- Sem compromisso marcado no Google Calendar hoje (o próprio Google confirmou por e-mail: "você não tem nenhum evento programado para hoje").
-- Sistema da Clínica (Painel Daniel): arquivo tá atualizado e também não tem nada marcado pra hoje.
+- 09:30 Enviar Leads Tráfego (recorrente, pra Victória entrar em contato)
+- 13:00 Reunião rennova
+- 17:00 Análise de Métricas (recorrente, ver números com Victória)
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
@@ -13,18 +14,18 @@ STATUS — 05/12/2026
 - Termos ao fechar orçamento
 
 📧 E-mails que precisam de você
-- Nenhum. Vi as 26 threads não lidas de hoje e são todas automáticas (AliExpress, Vercel, Shopee, Decathlon, Copart, LinkedIn, Skool, Indeed, Manychat, Asaas, Substack etc.) — nenhuma pessoa real te escreveu direto hoje.
+- Nenhum. Vi 17 não lidos de hoje, mas todos são newsletter, promoção ou aviso automático (AliExpress, Google, LinkedIn vagas, Pinterest, Vivareal/ZapImóveis, Dreamstime, Cifraclub, substack). Até o e-mail do Doug Demarco sobre o Instagram novo dele é newsletter de lista, não mensagem pessoal pra você.
 
 🟢 Ativo agora
-- Escritório virtual (portal Volo): no ar desde 26/11, Otávio rodando 7h e 15h. Última pendência registrada era a Clara sem resposta desde 20/11 e um anúncio com 13 conversas e só 1 lead — não tenho atualização se isso já foi resolvido.
-- Perfil Instagram pra empresas em geral: mudança de direcionamento decidida em 24/11 (saiu do nicho só clínica/HOF), ainda com ajuste pendente de CTAs e textos antigos do nicho velho.
-- Demo Regulariza Imob: feita pra apresentação de 02/12 com o contratante — não tenho registro aqui do resultado dessa reunião.
+- Escritório Virtual: no ar desde 26/11, vigiando a clínica a cada 5 minutos e o Otávio mandando análise de manhã e à tarde. Falta a Fase 2 (campo de ordem livre + ponte pro Claude Code no Mac).
+- CRM Clínicas Jarvis: visual novo pronto na branch separada, esperando você revisar e aprovar pra publicar.
+- Direct do Instagram com IA: App Review enviado pra Meta, esperando aprovação da permissão de mensagens.
+- Campanha Meta Ads (formulário): rodando R$ 40/dia com o público de compradores da Linda.
 
 ⏸️ Pausado
-- Follow-up automático WhatsApp (sequência via Meta Cloud API pro CRM): pausado desde 28/07, sem motivo detalhado nos arquivos.
+- Follow-up automático via WhatsApp: pausado desde 28/07, sem motivo novo registrado.
+- Prospecção HOF (coletor de leads no Google Maps): desligada em 16/11 porque você pediu pra parar ("não preciso de mais leads por enquanto").
 
 ⚠️ Precisa de você
-- Escritório virtual: decidir o que fazer com a Clara sem resposta e o anúncio de baixa conversão (se ainda não resolveu).
-- Perfil empresas geral: confirmar se já pode trocar os textos fixos que ainda falam de clínica/paciente antes de generalizar tudo.
-- Demo Regulariza Imob: só publicar no ar com seu ok explícito.
-- Relatório CEO diário/semanal por push: pedido em 19/10, ainda não construído.
+- Rebrand pra Clínicas de Alto Voo: nome já decidido, mas o escopo (onde aplicar, apelido curto) continua em aberto.
+- Relatório CEO diário/semanal: você pediu em 19/10 e ainda não foi construído.
