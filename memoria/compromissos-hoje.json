@@ -1,7 +1,15 @@
 {
-  "atualizado_em": "2026-12-06T09:53:52.753Z",
-  "data": "2026-12-06",
-  "compromissos": [],
+  "atualizado_em": "2026-12-07T09:53:52.591Z",
+  "data": "2026-12-07",
+  "compromissos": [
+    {
+      "titulo": "Reunião rennova",
+      "data": "2026-12-07",
+      "hora_inicio": "13:00:00",
+      "hora_fim": "13:30:00",
+      "observacoes": null
+    }
+  ],
   "tarefas_pendentes": [
     {
       "titulo": "Plano de Comissionamento Comercial",
