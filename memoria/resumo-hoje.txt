@@ -1,31 +1,29 @@
-DATA: 2026-12-07
+DATA: 2026-12-08
 
-STATUS — 07/12/2026
+STATUS — 08/12/2026
 
 📅 Agenda de hoje
-- 09:30 Enviar Leads Tráfego (recorrente, pra Victória entrar em contato)
-- 13:00 Reunião rennova
-- 17:00 Análise de Métricas (recorrente, ver números com Victória)
+- 05:30 Devocional LGND
+- 09:00 Reunião Vini Regulariza (projeto da demo imobiliária)
+- Sistema da Clínica (Painel Daniel) não trouxe compromisso extra hoje, o arquivo tá atualizado mas a lista vem vazia
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
-- Finalizar contrato automático após orçamento fechado (Aba Diagnóstico no Claude)
 - Transferência Kwid
-- Termos ao fechar orçamento
 
 📧 E-mails que precisam de você
-- Nenhum. Vi 17 não lidos de hoje, mas todos são newsletter, promoção ou aviso automático (AliExpress, Google, LinkedIn vagas, Pinterest, Vivareal/ZapImóveis, Dreamstime, Cifraclub, substack). Até o e-mail do Doug Demarco sobre o Instagram novo dele é newsletter de lista, não mensagem pessoal pra você.
+- Nenhum. Tem 29 não lidos nas últimas 24h, mas todos são automáticos (Amazon, Shopee, AliExpress, LinkedIn, Vercel, Google, promoções) ou newsletter. Nenhuma pessoa real escreveu pra você hoje
 
 🟢 Ativo agora
-- Escritório Virtual: no ar desde 26/11, vigiando a clínica a cada 5 minutos e o Otávio mandando análise de manhã e à tarde. Falta a Fase 2 (campo de ordem livre + ponte pro Claude Code no Mac).
-- CRM Clínicas Jarvis: visual novo pronto na branch separada, esperando você revisar e aprovar pra publicar.
-- Direct do Instagram com IA: App Review enviado pra Meta, esperando aprovação da permissão de mensagens.
-- Campanha Meta Ads (formulário): rodando R$ 40/dia com o público de compradores da Linda.
+- Demo Regulariza Imob: reunião hoje de manhã com o Vini pra mostrar a demo e fechar o escopo do projeto real
+- Sistema da Clínica / portal Volo: CRM rodando, parte 2 do desenho novo publicada; falta você colar a migration 114 no Supabase pra gamificação funcionar direito
+- Escritório Virtual: no ar desde 26/11, vigia rodando de 5 em 5 min, Otávio mandando análise 7h e 15h; falta a Fase 2 (ordem livre + ponte pro Claude Code no Mac)
+- Perfil do Instagram: desde 24/11 saiu do nicho só clínica e virou conteúdo pra empresa em geral que vende serviço ou produto
 
 ⏸️ Pausado
-- Follow-up automático via WhatsApp: pausado desde 28/07, sem motivo novo registrado.
-- Prospecção HOF (coletor de leads no Google Maps): desligada em 16/11 porque você pediu pra parar ("não preciso de mais leads por enquanto").
+- Follow-up automático via WhatsApp (Meta Cloud API): parado desde 28/07 esperando você terminar a verificação do Meta Business
 
 ⚠️ Precisa de você
-- Rebrand pra Clínicas de Alto Voo: nome já decidido, mas o escopo (onde aplicar, apelido curto) continua em aberto.
-- Relatório CEO diário/semanal: você pediu em 19/10 e ainda não foi construído.
+- Colar a migration 114 no Supabase pra destravar a gamificação do CRM
+- Decidir se retoma a burocracia do Meta Business pro follow-up automático (tá parado faz meses)
+- As 2 tarefas do Painel Daniel: Plano de Comissionamento Comercial e Transferência Kwid
