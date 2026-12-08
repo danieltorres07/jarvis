@@ -1,30 +1,14 @@
 {
-  "atualizado_em": "2026-12-07T09:53:52.591Z",
-  "data": "2026-12-07",
-  "compromissos": [
-    {
-      "titulo": "Reunião rennova",
-      "data": "2026-12-07",
-      "hora_inicio": "13:00:00",
-      "hora_fim": "13:30:00",
-      "observacoes": null
-    }
-  ],
+  "atualizado_em": "2026-12-08T09:53:52.756Z",
+  "data": "2026-12-08",
+  "compromissos": [],
   "tarefas_pendentes": [
     {
       "titulo": "Plano de Comissionamento Comercial",
       "concluida": false
     },
     {
-      "titulo": "Finalizar contrato automático após orçamento fechado (Aba Diagnóstico no Claude)",
-      "concluida": false
-    },
-    {
       "titulo": "Transferência Kwid",
-      "concluida": false
-    },
-    {
-      "titulo": "Termos ao fechar orçamento",
       "concluida": false
     }
   ]
