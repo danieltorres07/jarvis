@@ -1,29 +1,29 @@
-DATA: 2026-12-08
+DATA: 2026-12-09
 
-STATUS — 08/12/2026
+STATUS — 09/12/2026
 
 📅 Agenda de hoje
-- 05:30 Devocional LGND
-- 09:00 Reunião Vini Regulariza (projeto da demo imobiliária)
-- Sistema da Clínica (Painel Daniel) não trouxe compromisso extra hoje, o arquivo tá atualizado mas a lista vem vazia
+- Sem evento marcado na sua agenda do Google pra hoje
+- memoria/compromissos-hoje.json está atualizado (data bate com hoje), mas a lista de compromissos do Sistema da Clínica também veio vazia
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum. Tem 29 não lidos nas últimas 24h, mas todos são automáticos (Amazon, Shopee, AliExpress, LinkedIn, Vercel, Google, promoções) ou newsletter. Nenhuma pessoa real escreveu pra você hoje
+- Nenhum e-mail de pessoa real pendente hoje — as não lidas de hoje são tudo newsletter/promoção/automático (AliExpress, Shopee, LinkedIn job alert, Supabase, Simon, VivaReal, Copart, HeyGen, Azul, Pinterest etc.)
 
 🟢 Ativo agora
-- Demo Regulariza Imob: reunião hoje de manhã com o Vini pra mostrar a demo e fechar o escopo do projeto real
-- Sistema da Clínica / portal Volo: CRM rodando, parte 2 do desenho novo publicada; falta você colar a migration 114 no Supabase pra gamificação funcionar direito
-- Escritório Virtual: no ar desde 26/11, vigia rodando de 5 em 5 min, Otávio mandando análise 7h e 15h; falta a Fase 2 (ordem livre + ponte pro Claude Code no Mac)
-- Perfil do Instagram: desde 24/11 saiu do nicho só clínica e virou conteúdo pra empresa em geral que vende serviço ou produto
+- Carrossel automático: sistema roda sozinho gerando os carrosséis do dia
+- Escritório virtual da clínica: no ar, vigiando o sistema da clínica
+- Resposta automática no WhatsApp: ativa pra número novo
 
 ⏸️ Pausado
-- Follow-up automático via WhatsApp (Meta Cloud API): parado desde 28/07 esperando você terminar a verificação do Meta Business
+- Follow-up automático via WhatsApp (sequência pro CRM): pausado desde 28/07, sem retomada registrada
 
 ⚠️ Precisa de você
-- Colar a migration 114 no Supabase pra destravar a gamificação do CRM
-- Decidir se retoma a burocracia do Meta Business pro follow-up automático (tá parado faz meses)
-- As 2 tarefas do Painel Daniel: Plano de Comissionamento Comercial e Transferência Kwid
+- Rebrand "Clínicas de Alto Voo": nome já decidido, mas o escopo (onde aplicar, apelido curto, visual) ainda tá em aberto esperando sua decisão
+- Campanha de Meta Ads via API: esperando o token da conta de anúncios
+- Direct do Instagram com IA: falta rodar a migration e configurar o webhook pra ficar completo
+
+Obs: esse resumo usa o que tá documentado em memoria/ — se algum projeto mudou de status e ainda não foi anotado lá, não vai aparecer certo aqui.
