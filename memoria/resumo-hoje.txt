@@ -1,29 +1,33 @@
-DATA: 2026-12-09
+DATA: 2026-12-10
 
-STATUS — 09/12/2026
+STATUS — 10/12/2026
 
 📅 Agenda de hoje
-- Sem evento marcado na sua agenda do Google pra hoje
-- memoria/compromissos-hoje.json está atualizado (data bate com hoje), mas a lista de compromissos do Sistema da Clínica também veio vazia
+- Sem compromisso marcado no Google Calendar
+- Arquivo compromissos-hoje.json tá atualizado (data de hoje) e também não traz compromisso nenhum
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum e-mail de pessoa real pendente hoje — as não lidas de hoje são tudo newsletter/promoção/automático (AliExpress, Shopee, LinkedIn job alert, Supabase, Simon, VivaReal, Copart, HeyGen, Azul, Pinterest etc.)
+- Nenhum. Deu uma olhada nos não lidos de hoje e é tudo newsletter/promoção/automático (AliExpress, Substack, Shopee, Booking, LinkedIn job alert, etc) — ninguém escreveu de verdade pro Daniel hoje.
 
 🟢 Ativo agora
-- Carrossel automático: sistema roda sozinho gerando os carrosséis do dia
-- Escritório virtual da clínica: no ar, vigiando o sistema da clínica
-- Resposta automática no WhatsApp: ativa pra número novo
+- Sistema da Clínica (dentro do portal Volo): em operação, vigia e escritório virtual no ar
+- Carrossel automático: gerando 7/dia, 5 posts publicados por dia
+- Prospecção HOF: coletando 20 clínicas/dia com WhatsApp direto no CRM
+- CRM Harmo: régua de automação e auto-move ligados
+- Programa Aceleração 4D (mentoria): em estruturação, é a prioridade de lançamento dos 90 dias
+- Do WhatsApp à Consulta (ex-Secretária que Converte): LP v3 oficial no ar, é a outra prioridade de lançamento
 
 ⏸️ Pausado
-- Follow-up automático via WhatsApp (sequência pro CRM): pausado desde 28/07, sem retomada registrada
+- Follow-up automático via WhatsApp (Meta Cloud API): pausado desde 28/07, sem motivo detalhado aqui na memória
 
 ⚠️ Precisa de você
-- Rebrand "Clínicas de Alto Voo": nome já decidido, mas o escopo (onde aplicar, apelido curto, visual) ainda tá em aberto esperando sua decisão
-- Campanha de Meta Ads via API: esperando o token da conta de anúncios
-- Direct do Instagram com IA: falta rodar a migration e configurar o webhook pra ficar completo
+- Rebrand Clínicas de Alto Voo: nome decidido, mas escopo (visual, onde aplicar, apelido curto) ainda em aberto
+- Relatório CEO diário/semanal: foi pedido em 19/10 e ainda não foi construído
+- Campanha Meta Ads via API: aguardando token em .meta-ads.env
+- Instagram Direct com IA: falta rodar a migration 123 e configurar o webhook
 
-Obs: esse resumo usa o que tá documentado em memoria/ — se algum projeto mudou de status e ainda não foi anotado lá, não vai aparecer certo aqui.
+Obs: as seções Ativo/Pausado/Precisa de você vieram do índice resumido em memoria/MEMORY.md, não de uma leitura funda de cada projeto — se quiser o detalhe de algum, só pedir.
