@@ -1,33 +1,36 @@
-DATA: 2026-12-10
+DATA: 2026-12-11
 
-STATUS — 10/12/2026
+STATUS — 11/12/2026
 
 📅 Agenda de hoje
-- Sem compromisso marcado no Google Calendar
-- Arquivo compromissos-hoje.json tá atualizado (data de hoje) e também não traz compromisso nenhum
+- Nenhum compromisso no Google Calendar (o próprio Google mandou e-mail confirmando: "você não tem nenhum evento programado para hoje")
+- Nenhum compromisso registrado no Sistema da Clínica pra hoje (arquivo atualizado, lista vazia)
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum. Deu uma olhada nos não lidos de hoje e é tudo newsletter/promoção/automático (AliExpress, Substack, Shopee, Booking, LinkedIn job alert, etc) — ninguém escreveu de verdade pro Daniel hoje.
+- Nenhum. Tudo que chegou hoje foi newsletter, promoção ou notificação automática (AliExpress, Shopee, LinkedIn, Indeed, Vivo, Azul, Smiles, Simon, Casio, HeyGen, Copart, Webmotors, Buser, boleto Allcare, transferência Asaas, Pinterest, WP Developer, Ulta, Daz3D, campanhas da Pedro Sobral). Nenhuma mensagem de pessoa real escrevendo pra você.
 
 🟢 Ativo agora
-- Sistema da Clínica (dentro do portal Volo): em operação, vigia e escritório virtual no ar
-- Carrossel automático: gerando 7/dia, 5 posts publicados por dia
-- Prospecção HOF: coletando 20 clínicas/dia com WhatsApp direto no CRM
-- CRM Harmo: régua de automação e auto-move ligados
-- Programa Aceleração 4D (mentoria): em estruturação, é a prioridade de lançamento dos 90 dias
-- Do WhatsApp à Consulta (ex-Secretária que Converte): LP v3 oficial no ar, é a outra prioridade de lançamento
+- Escritório Virtual (Sistema da Clínica): no ar desde 26/11, vigia a cada 5 min, falta a Fase 2 (ordem livre + Claude Code no Mac)
+- Carrossel automático: gerando os posts do dia, rodando desde 19/10
+- Prospecção HOF: Google Maps trazendo 20 clínicas/dia + robô no Instagram achando leads
+- Atende & Vende: venda 1 a 1 via cliente oculto + DM (método Voss), meta de 10 clínicas
+- Playbook de e-mail automático: no ar desde 21/09 via Resend
+- LP Sprint 30 dias: no ar em clinicasaltovoo.vercel.app/sprint-30-dias
+- Harmo CRM: régua de automação ligada desde 26/10
 
 ⏸️ Pausado
-- Follow-up automático via WhatsApp (Meta Cloud API): pausado desde 28/07, sem motivo detalhado aqui na memória
+- Follow-up automático via WhatsApp (CRM): pausado desde 28/07, sem data de retomada registrada
+- Campanha Meta Ads "Tráfego Playbook": pausada dentro da campanha ativa
 
 ⚠️ Precisa de você
-- Rebrand Clínicas de Alto Voo: nome decidido, mas escopo (visual, onde aplicar, apelido curto) ainda em aberto
-- Relatório CEO diário/semanal: foi pedido em 19/10 e ainda não foi construído
-- Campanha Meta Ads via API: aguardando token em .meta-ads.env
-- Instagram Direct com IA: falta rodar a migration 123 e configurar o webhook
+- Meta Ads: campanha pronta pra subir, só falta o token em ~/Daniel Torres/.meta-ads.env
+- Relatório CEO (diário/semanal por push): pedido em 19/10, ainda não construído
+- Rebrand "Clínicas de Alto Vôo": nome decidido em 25/07, mas escopo (onde aplicar, apelido curto) ainda em aberto
+- Pivot de perfil: desde 05/11 em aberto se troca o nicho HOF por "soluções de IA pra vendas" — decisão ainda não tomada
+- Instagram Direct da Linda (IA pro WhatsApp): falta rodar a migration 123 e configurar o webhook no painel
 
-Obs: as seções Ativo/Pausado/Precisa de você vieram do índice resumido em memoria/MEMORY.md, não de uma leitura funda de cada projeto — se quiser o detalhe de algum, só pedir.
+Observação: não tentei checar o estado atual de todos os ~90 projetos no histórico (memoria/), só os mais recentes e ligados às prioridades dos 90 dias. Se quiser um raio-x completo de algum projeto específico, só pedir.
