@@ -1,36 +1,36 @@
-DATA: 2026-12-11
+DATA: 2026-12-12
 
-STATUS — 11/12/2026
+STATUS - 12/12/2026 (sábado)
 
 📅 Agenda de hoje
-- Nenhum compromisso no Google Calendar (o próprio Google mandou e-mail confirmando: "você não tem nenhum evento programado para hoje")
-- Nenhum compromisso registrado no Sistema da Clínica pra hoje (arquivo atualizado, lista vazia)
+- Nenhum evento marcado no Google Agenda hoje (o próprio Google já confirmou por e-mail que você não tem nada programado)
+- Sistema da Clínica: o arquivo de compromissos de hoje está atualizado (gerado hoje), mas não trouxe nenhum compromisso
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum. Tudo que chegou hoje foi newsletter, promoção ou notificação automática (AliExpress, Shopee, LinkedIn, Indeed, Vivo, Azul, Smiles, Simon, Casio, HeyGen, Copart, Webmotors, Buser, boleto Allcare, transferência Asaas, Pinterest, WP Developer, Ulta, Daz3D, campanhas da Pedro Sobral). Nenhuma mensagem de pessoa real escrevendo pra você.
+- Nenhum e-mail de pessoa real pendente hoje. O que chegou nas últimas 24h foi tudo automático ou promoção (notificação do Google Agenda, Daz3D, Shopee, Vercel, Copart, HeyGen, Asaas, Nomad, Indeed, newsletters)
 
 🟢 Ativo agora
-- Escritório Virtual (Sistema da Clínica): no ar desde 26/11, vigia a cada 5 min, falta a Fase 2 (ordem livre + Claude Code no Mac)
-- Carrossel automático: gerando os posts do dia, rodando desde 19/10
-- Prospecção HOF: Google Maps trazendo 20 clínicas/dia + robô no Instagram achando leads
-- Atende & Vende: venda 1 a 1 via cliente oculto + DM (método Voss), meta de 10 clínicas
-- Playbook de e-mail automático: no ar desde 21/09 via Resend
-- LP Sprint 30 dias: no ar em clinicasaltovoo.vercel.app/sprint-30-dias
-- Harmo CRM: régua de automação ligada desde 26/10
+- Aceleração Clínica 4D / Caminho do Cliente 4D: estrutura em pé, falta fechar a Trilha Técnica com a Linda
+- Carrossel automático: rodando 7 por dia, 5 posts/dia
+- Prospecção HOF: 20 clínicas/dia com WhatsApp direto no CRM
+- Meta Ads (Atende & Vende): campanha de formulário ativa, R$40/dia
+- Escritório Virtual da clínica: no ar desde 26/11, vigia rodando
+- Harmo CRM: régua e auto-move ligados desde 26/10
+- Rebrand Clínicas de Alto Voo: nome decidido, aplicando no material novo
+- Perfil pra empresas em geral: pivot decidido, ajustando a copy de clínica pra empresa
+- Instagram Direct + IA (Linda): App Review enviado pra Meta dia 24/11, aguardando aprovação
 
 ⏸️ Pausado
-- Follow-up automático via WhatsApp (CRM): pausado desde 28/07, sem data de retomada registrada
-- Campanha Meta Ads "Tráfego Playbook": pausada dentro da campanha ativa
+- Follow-up automático WhatsApp: pausado desde 28/07
+- Campanha Meta Ads de público aberto (filtro de profissões): pausada, só roda o conjunto de compradores/formulário
 
 ⚠️ Precisa de você
-- Meta Ads: campanha pronta pra subir, só falta o token em ~/Daniel Torres/.meta-ads.env
-- Relatório CEO (diário/semanal por push): pedido em 19/10, ainda não construído
-- Rebrand "Clínicas de Alto Vôo": nome decidido em 25/07, mas escopo (onde aplicar, apelido curto) ainda em aberto
-- Pivot de perfil: desde 05/11 em aberto se troca o nicho HOF por "soluções de IA pra vendas" — decisão ainda não tomada
-- Instagram Direct da Linda (IA pro WhatsApp): falta rodar a migration 123 e configurar o webhook no painel
-
-Observação: não tentei checar o estado atual de todos os ~90 projetos no histórico (memoria/), só os mais recentes e ligados às prioridades dos 90 dias. Se quiser um raio-x completo de algum projeto específico, só pedir.
+- Relatório CEO diário/semanal: você pediu em 19/10 e ainda não foi construído
+- Rebrand Alto Voo: falta decidir quando troca logo/nome nos documentos antigos
+- Demo Regulariza Imob: só publica na Vercel com seu ok explícito
+- Auditoria CRM da 2ª clínica: falta decisão sobre conversar com advogado por causa do vazamento anterior
+- Trilha Técnica com a Linda: sessão pra fechar escopo e preço ainda não foi marcada
