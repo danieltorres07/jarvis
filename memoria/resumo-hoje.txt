@@ -1,36 +1,33 @@
-DATA: 2026-12-12
+DATA: 2026-12-13
 
-STATUS - 12/12/2026 (sábado)
+STATUS — 13/12/2026 (domingo)
 
 📅 Agenda de hoje
-- Nenhum evento marcado no Google Agenda hoje (o próprio Google já confirmou por e-mail que você não tem nada programado)
-- Sistema da Clínica: o arquivo de compromissos de hoje está atualizado (gerado hoje), mas não trouxe nenhum compromisso
+- Nenhum evento no Google Calendar hoje (o próprio Google confirmou por e-mail: "você não tem nenhum evento programado para hoje")
+- memoria/compromissos-hoje.json está atualizado (data bate com hoje), mas a lista de compromissos do Sistema da Clínica veio vazia
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum e-mail de pessoa real pendente hoje. O que chegou nas últimas 24h foi tudo automático ou promoção (notificação do Google Agenda, Daz3D, Shopee, Vercel, Copart, HeyGen, Asaas, Nomad, Indeed, newsletters)
+- Nenhum. As 26 threads não lidas de hoje são tudo automático/promoção: aviso do Google Agenda, Daz3D, AliExpress, CryptoTab, Viva Real, Zap Imóveis, Shopee, Indeed, Asaas, Ulta Beauty, Skool, SX Grupo, Pinterest, Human Academy, Miami Mall, Decolar, Azul, newsletter do Vini Grevy, LinkedIn, Midea Store, HeyGen. Nenhuma veio de pessoa real escrevendo direto pra você.
 
 🟢 Ativo agora
-- Aceleração Clínica 4D / Caminho do Cliente 4D: estrutura em pé, falta fechar a Trilha Técnica com a Linda
-- Carrossel automático: rodando 7 por dia, 5 posts/dia
-- Prospecção HOF: 20 clínicas/dia com WhatsApp direto no CRM
-- Meta Ads (Atende & Vende): campanha de formulário ativa, R$40/dia
-- Escritório Virtual da clínica: no ar desde 26/11, vigia rodando
-- Harmo CRM: régua e auto-move ligados desde 26/10
-- Rebrand Clínicas de Alto Voo: nome decidido, aplicando no material novo
-- Perfil pra empresas em geral: pivot decidido, ajustando a copy de clínica pra empresa
-- Instagram Direct + IA (Linda): App Review enviado pra Meta dia 24/11, aguardando aprovação
+- Carrossel automático: gerando 5 posts/dia (10:30, 12:30, 15:30, 17:30, 19:00) desde 19/10
+- Prospecção HOF (coletor Google Maps): rodando 20 clínicas/dia desde o conserto de 26/10
+- Playbook de e-mail automática (Resend): no ar desde 21/09, entrega na hora + e-mails nos dias 2, 4 e 7
+- Harmo CRM: régua, "Chamar hoje", IA e auto-move ligados desde 26/10
+- Resposta automática no WhatsApp: primeira resposta por IA ativa pra número novo
+- Escritório virtual da clínica: no ar desde 26/11, falta a Fase 2 (ordem livre + Mac)
+- Pivot do perfil: decidido em 24/11 sair do nicho só HOF e virar perfil pra empresas em geral
 
 ⏸️ Pausado
-- Follow-up automático WhatsApp: pausado desde 28/07
-- Campanha Meta Ads de público aberto (filtro de profissões): pausada, só roda o conjunto de compradores/formulário
+- Follow-up automático WhatsApp (Meta Cloud API, CRM do Sistema Clínico): pausado desde 28/07
 
 ⚠️ Precisa de você
-- Relatório CEO diário/semanal: você pediu em 19/10 e ainda não foi construído
-- Rebrand Alto Voo: falta decidir quando troca logo/nome nos documentos antigos
-- Demo Regulariza Imob: só publica na Vercel com seu ok explícito
-- Auditoria CRM da 2ª clínica: falta decisão sobre conversar com advogado por causa do vazamento anterior
-- Trilha Técnica com a Linda: sessão pra fechar escopo e preço ainda não foi marcada
+- Campanha de Meta Ads via API: esperando o token do Meta em ~/Daniel Torres/.meta-ads.env
+- Relatório CEO diário/semanal: foi pedido em 19/10 e ainda não foi construído
+- As duas tarefas do painel (Plano de Comissionamento Comercial e Transferência Kwid) seguem em aberto
+
+Obs: as seções Ativo/Pausado/Precisa de você vieram do índice da memoria/MEMORY.md (não abri cada arquivo de projeto um por um), então se algo mudou de status e não foi atualizado lá, pode estar desatualizado.
