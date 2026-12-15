@@ -1,32 +1,27 @@
-DATA: 2026-12-14
+DATA: 2026-12-15
 
-STATUS — 14/12/2026
+STATUS — 15/12/2026
 
 📅 Agenda de hoje
-- 14h às 16h: Reunião Vini Regulariza
-- memoria/compromissos-hoje.json está atualizado (data bate com hoje), mas a lista de compromissos do Sistema da Clínica veio vazia
+- 05:30 Devocional LGND
+- 15:00 Call Daniel (com Thiago, via Google Meet)
+- Sistema da Clínica: arquivo tá atualizado, mas não tem nenhum compromisso registrado lá pra hoje
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum. As 15 threads não lidas de hoje são tudo automático/promoção: aviso do Google Agenda, Daz3D, AliExpress, Ulta Beauty, Viva Real, Zap Imóveis, Indeed, Pinterest, newsletter do Vini Grevy, GGPoker, LinkedIn, Shopee, HeyGen. Nenhuma veio de pessoa real escrevendo direto pra você.
+- Nenhum. Os não lidos de hoje são tudo newsletter, promoção e notificação automática (Daz3D, Avast, Shopee, Azul, LinkedIn, Indeed, etc) — nenhuma mensagem de pessoa real pendente
 
 🟢 Ativo agora
-- Escritório virtual da clínica: no ar desde 26/11, Otávio e Vitória rodando; falta a Fase 2 (ordem livre + Claude Code no Mac)
-- Perfil @danieltorres.b: decisão de 24/11 em andamento, saindo do nicho só HOF pra falar com empresas em geral
-- Demo Regulariza Imob: a reunião de hoje com o Vini é sobre esse projeto (demo pronta em demo-imobiliaria/)
-- Carrossel automático, prospecção HOF, playbook de e-mail (Resend), Harmo CRM e resposta automática no WhatsApp: seguem rodando conforme o último registro na memória, sem mudança de status reportada
+- Escritório virtual: no ar desde 26/11, vigia e Otávio rodando normal (push 7h/15h). Falta a Fase 2 (ordem livre + ponte pro Claude Code no Mac)
+- Direct do Instagram com IA (Linda): App Review enviado pra Meta em 24/11 (instagram_manage_messages + instagram_basic), esperando aprovação pra directs de terceiros funcionarem de verdade
+- Perfil @danieltorres.b: desde 24/11 mudou de foco — saiu de clínica/HOF e virou conteúdo pra empresas em geral (serviço e produto)
 
 ⏸️ Pausado
-- Follow-up automático WhatsApp (Meta Cloud API, CRM do Sistema Clínico): pausado desde 28/07, esperando você configurar o Meta Business
+- Follow-up automático via WhatsApp (CRM Sistema Clínico): pausado desde 28/07/2026
 
 ⚠️ Precisa de você
-- Relatório CEO diário/semanal: foi pedido em 19/10 e ainda não foi construído
-- Rebrand Clínicas de Alto Voo: nome decidido em 25/07, mas escopo (onde aplicar, visual, apelido) ainda em aberto
-- Campanha de Meta Ads via API: esperando o token do Meta em ~/Daniel Torres/.meta-ads.env
-- CLAUDE.md e textos fixos (CTA, CRM26) ainda falam "paciente/clínica" — precisa decidir se atualiza pro novo posicionamento de empresas em geral
-- As duas tarefas do painel (Comissionamento e Transferência Kwid) seguem em aberto
-
-Obs: as seções Ativo/Pausado/Precisa de você vieram do índice da memoria/MEMORY.md (não abri cada arquivo de projeto um por um), então se algo mudou de status e não foi atualizado lá, pode estar desatualizado.
+- Relatório CEO diário/semanal: pedido em 19/10, ainda não foi construído — segue parado esperando prioridade
+- Escritório virtual: Otávio identificou que a Clara (IA) tá sem resposta registrada desde 20/11 e um anúncio com 13 conversas e só 1 lead (20 a 25/11), ainda sem investigar
