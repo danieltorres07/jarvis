@@ -1,27 +1,26 @@
-DATA: 2026-12-15
+DATA: 2026-12-16
 
-STATUS — 15/12/2026
+STATUS — 16/12/2026
 
 📅 Agenda de hoje
-- 05:30 Devocional LGND
-- 15:00 Call Daniel (com Thiago, via Google Meet)
-- Sistema da Clínica: arquivo tá atualizado, mas não tem nenhum compromisso registrado lá pra hoje
+- Nenhum compromisso no Google Calendar pra hoje (o próprio Google confirmou de manhã, por e-mail)
+- Sistema da Clínica: arquivo atualizado, mas sem nenhum compromisso registrado pra hoje
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum. Os não lidos de hoje são tudo newsletter, promoção e notificação automática (Daz3D, Avast, Shopee, Azul, LinkedIn, Indeed, etc) — nenhuma mensagem de pessoa real pendente
+- Nenhum. Os não lidos de hoje são tudo newsletter, promoção e notificação automática (Supabase, Daz3D, Wellhub, AliExpress, Decathlon, Sem Parar, Zap Imóveis, Viva Real, SX Grupo, Human Academy, Indeed, Manychat, Vercel) — nenhuma mensagem de pessoa real pendente
 
 🟢 Ativo agora
-- Escritório virtual: no ar desde 26/11, vigia e Otávio rodando normal (push 7h/15h). Falta a Fase 2 (ordem livre + ponte pro Claude Code no Mac)
-- Direct do Instagram com IA (Linda): App Review enviado pra Meta em 24/11 (instagram_manage_messages + instagram_basic), esperando aprovação pra directs de terceiros funcionarem de verdade
-- Perfil @danieltorres.b: desde 24/11 mudou de foco — saiu de clínica/HOF e virou conteúdo pra empresas em geral (serviço e produto)
+- Escritório virtual: no ar desde 26/11, vigia e Otávio rodando (push 7h/15h). Falta a Fase 2 (ordem livre + ponte pro Claude Code no Mac)
+- Direct do Instagram com IA (Linda): App Review enviado pra Meta em 24/11, esperando aprovação pra directs de terceiros funcionarem de verdade
+- Perfil @danieltorres.b: desde 24/11 mudou de foco, saiu de clínica/HOF e virou conteúdo pra empresas em geral
 
 ⏸️ Pausado
 - Follow-up automático via WhatsApp (CRM Sistema Clínico): pausado desde 28/07/2026
 
 ⚠️ Precisa de você
-- Relatório CEO diário/semanal: pedido em 19/10, ainda não foi construído — segue parado esperando prioridade
-- Escritório virtual: Otávio identificou que a Clara (IA) tá sem resposta registrada desde 20/11 e um anúncio com 13 conversas e só 1 lead (20 a 25/11), ainda sem investigar
+- Relatório CEO diário/semanal: pedido em 19/10, ainda não foi construído, segue parado esperando prioridade
+- Escritório virtual: Otávio identificou que a Clara (IA) tá sem resposta registrada desde 20/11 e um anúncio com 13 conversas e só 1 lead, ainda sem investigar
