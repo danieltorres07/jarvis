@@ -1,26 +1,30 @@
-DATA: 2026-12-16
+DATA: 2026-12-17
 
-STATUS — 16/12/2026
+STATUS — 17/12/2026
 
 📅 Agenda de hoje
-- Nenhum compromisso no Google Calendar pra hoje (o próprio Google confirmou de manhã, por e-mail)
-- Sistema da Clínica: arquivo atualizado, mas sem nenhum compromisso registrado pra hoje
+Nada marcado no Google Calendar pra hoje.
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum. Os não lidos de hoje são tudo newsletter, promoção e notificação automática (Supabase, Daz3D, Wellhub, AliExpress, Decathlon, Sem Parar, Zap Imóveis, Viva Real, SX Grupo, Human Academy, Indeed, Manychat, Vercel) — nenhuma mensagem de pessoa real pendente
+Nenhum e-mail de pessoa real pendente hoje, só coisa automática e promocional (Google, newsletters, lojas, afiliados).
 
 🟢 Ativo agora
-- Escritório virtual: no ar desde 26/11, vigia e Otávio rodando (push 7h/15h). Falta a Fase 2 (ordem livre + ponte pro Claude Code no Mac)
-- Direct do Instagram com IA (Linda): App Review enviado pra Meta em 24/11, esperando aprovação pra directs de terceiros funcionarem de verdade
-- Perfil @danieltorres.b: desde 24/11 mudou de foco, saiu de clínica/HOF e virou conteúdo pra empresas em geral
+- Carrossel automático: sistema gerando os posts sozinho, rodando desde outubro.
+- Escritório virtual: no ar desde 26/11, vigiando a operação a cada 5 minutos; falta a Fase 2 (ordem livre + ponte com o Claude Code do Mac).
+- Direct do Instagram com IA: webhook e integração prontos, enviado pra aprovação da Meta em 24/11, aguardando resultado do App Review.
+- Régua automática de follow-up da Harmo: ligada.
+- Prospecção HOF: rodando, 20 clínicas por dia no CRM.
 
 ⏸️ Pausado
-- Follow-up automático via WhatsApp (CRM Sistema Clínico): pausado desde 28/07/2026
+- Follow-up automático por WhatsApp (sequência via Meta Cloud API): pausado desde 28/07, sem motivo registrado na memória.
 
 ⚠️ Precisa de você
-- Relatório CEO diário/semanal: pedido em 19/10, ainda não foi construído, segue parado esperando prioridade
-- Escritório virtual: Otávio identificou que a Clara (IA) tá sem resposta registrada desde 20/11 e um anúncio com 13 conversas e só 1 lead, ainda sem investigar
+- Resultado do App Review da Meta pro direct do Instagram (enviado 24/11) ainda não aparece registrado como aprovado.
+- Decisão sobre as "fases do voo" no rebrand Clínicas de Alto Vôo (Decolagem/Subida/Cruzeiro/Pouso) segue em aberto, você mesmo pediu pra não esquentar com isso por enquanto.
+- Pivot do perfil pra soluções de IA (levantado em 05/11) ainda sem decisão final registrada.
+
+Obs: a última atualização de memória sobre esses projetos é de novembro, pode ter mudado coisa que não tá aparecendo aqui.
