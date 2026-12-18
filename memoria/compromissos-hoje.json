@@ -1,7 +1,15 @@
 {
-  "atualizado_em": "2026-12-17T09:53:52.653Z",
-  "data": "2026-12-17",
-  "compromissos": [],
+  "atualizado_em": "2026-12-18T09:53:52.600Z",
+  "data": "2026-12-18",
+  "compromissos": [
+    {
+      "titulo": "Salao",
+      "data": "2026-12-18",
+      "hora_inicio": "09:00:00",
+      "hora_fim": "09:30:00",
+      "observacoes": null
+    }
+  ],
   "tarefas_pendentes": [
     {
       "titulo": "Plano de Comissionamento Comercial",
