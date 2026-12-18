@@ -1,30 +1,31 @@
-DATA: 2026-12-17
+DATA: 2026-12-18
 
-STATUS — 17/12/2026
+STATUS — 18/12/2026
 
 📅 Agenda de hoje
-Nada marcado no Google Calendar pra hoje.
+- 09:00 Salão
+- 10:00 Call com Thiago
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-Nenhum e-mail de pessoa real pendente hoje, só coisa automática e promocional (Google, newsletters, lojas, afiliados).
+- Nenhum e-mail de pessoa real pendente hoje, só automático e promoção (notificação de calendário, newsletters, lojas, apps)
 
 🟢 Ativo agora
-- Carrossel automático: sistema gerando os posts sozinho, rodando desde outubro.
-- Escritório virtual: no ar desde 26/11, vigiando a operação a cada 5 minutos; falta a Fase 2 (ordem livre + ponte com o Claude Code do Mac).
-- Direct do Instagram com IA: webhook e integração prontos, enviado pra aprovação da Meta em 24/11, aguardando resultado do App Review.
-- Régua automática de follow-up da Harmo: ligada.
-- Prospecção HOF: rodando, 20 clínicas por dia no CRM.
+- CRM Clínicas Jarvis: branch visual-jarvis pronta (menu, gamificação, permissões), falta você decidir quando desliga o acesso livre de homologação e publica na main
+- Escritório Virtual (Harmo): no ar, vigia rodando sozinho a cada 5 min, falta a Fase 2 (campo de ordem livre + ponte com o Mac)
+- Auditoria CRM segunda clínica: Fase 1 (CRM genérico) rodando, próximo passo é homologar com dados fictícios
+- Instagram Direct com IA: App Review enviado pro Meta (permissão instagram_manage_messages), esperando aprovação pra liberar o direct de clientes de terceiros
+- Perfil Empresas Geral: ajustando conteúdo pra falar com empresas em geral, não só clínica
 
 ⏸️ Pausado
-- Follow-up automático por WhatsApp (sequência via Meta Cloud API): pausado desde 28/07, sem motivo registrado na memória.
+- Prospecção HOF (coletor Google Maps): parada a seu pedido desde 16/11
+- Follow-up automático WhatsApp (Meta Cloud API): parado desde 28/07, nunca foi retomado
 
 ⚠️ Precisa de você
-- Resultado do App Review da Meta pro direct do Instagram (enviado 24/11) ainda não aparece registrado como aprovado.
-- Decisão sobre as "fases do voo" no rebrand Clínicas de Alto Vôo (Decolagem/Subida/Cruzeiro/Pouso) segue em aberto, você mesmo pediu pra não esquentar com isso por enquanto.
-- Pivot do perfil pra soluções de IA (levantado em 05/11) ainda sem decisão final registrada.
-
-Obs: a última atualização de memória sobre esses projetos é de novembro, pode ter mudado coisa que não tá aparecendo aqui.
+- Sistema Clínico: tem uma migration (SQL 114) que só você consegue colar no editor do Supabase, enquanto não roda as telas ficam avisando
+- Meta Ads: token atual sem a permissão leads_retrieval, leads do formulário ficam presos na Central de Leads da Meta até regenerar o token
+- Follow-up Novos Leads: mensagens D+3 e D+20 da régua do CRM ainda não foram reescritas, pendente desde a revisão de 26/10
+- Escritório Virtual: um anúncio apareceu com 13 conversas e só 1 lead (20-25/11), ninguém investigou isso ainda
