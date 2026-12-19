@@ -1,31 +1,29 @@
-DATA: 2026-12-18
+DATA: 2026-12-19
 
-STATUS — 18/12/2026
+STATUS — 19/12/2026
 
 📅 Agenda de hoje
-- 09:00 Salão
-- 10:00 Call com Thiago
+- Nenhum evento no Google Calendar hoje (o próprio Google mandou aviso: "você não tem eventos programados para hoje")
+- 07:00–08:30: Unha gel (compromisso pessoal, do arquivo de compromissos de hoje)
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum e-mail de pessoa real pendente hoje, só automático e promoção (notificação de calendário, newsletters, lojas, apps)
+- Nenhum e-mail de pessoa real chegou hoje. Só newsletter, promoção e notificação automática (AliExpress, Vercel, LinkedIn, Decathlon, Copart, Booking, etc.)
 
 🟢 Ativo agora
-- CRM Clínicas Jarvis: branch visual-jarvis pronta (menu, gamificação, permissões), falta você decidir quando desliga o acesso livre de homologação e publica na main
-- Escritório Virtual (Harmo): no ar, vigia rodando sozinho a cada 5 min, falta a Fase 2 (campo de ordem livre + ponte com o Mac)
-- Auditoria CRM segunda clínica: Fase 1 (CRM genérico) rodando, próximo passo é homologar com dados fictícios
-- Instagram Direct com IA: App Review enviado pro Meta (permissão instagram_manage_messages), esperando aprovação pra liberar o direct de clientes de terceiros
-- Perfil Empresas Geral: ajustando conteúdo pra falar com empresas em geral, não só clínica
+- Carrossel automático: rodando sozinho, gera 7 carrosséis por dia, 5 posts nos horários fixos
+- Prospecção HOF: pegando 20 clínicas por dia com WhatsApp direto no CRM
+- Escritório virtual da clínica: no ar, vigia a cada 5 min, falta só a Fase 2
+- Régua de automação do CRM da Harmo: ligada e rodando
 
 ⏸️ Pausado
-- Prospecção HOF (coletor Google Maps): parada a seu pedido desde 16/11
-- Follow-up automático WhatsApp (Meta Cloud API): parado desde 28/07, nunca foi retomado
+- Follow-up automático via WhatsApp (Meta Cloud API): pausado desde julho
 
 ⚠️ Precisa de você
-- Sistema Clínico: tem uma migration (SQL 114) que só você consegue colar no editor do Supabase, enquanto não roda as telas ficam avisando
-- Meta Ads: token atual sem a permissão leads_retrieval, leads do formulário ficam presos na Central de Leads da Meta até regenerar o token
-- Follow-up Novos Leads: mensagens D+3 e D+20 da régua do CRM ainda não foram reescritas, pendente desde a revisão de 26/10
-- Escritório Virtual: um anúncio apareceu com 13 conversas e só 1 lead (20-25/11), ninguém investigou isso ainda
+- Campanha de Meta Ads via API: travada esperando o token (.meta-ads.env)
+- IA no direct do Instagram da Linda: falta subir a migration 123 e configurar o webhook
+- Rebrand pra "Clínicas de Alto Voo": escopo (visual, onde aplicar) ainda em aberto
+- Relatório CEO diário/semanal: foi pedido em outubro e ainda não foi construído
