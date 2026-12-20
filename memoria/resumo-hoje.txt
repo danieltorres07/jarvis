@@ -1,29 +1,34 @@
-DATA: 2026-12-19
+DATA: 2026-12-20
 
-STATUS — 19/12/2026
+STATUS — 20/12/2026 (domingo)
 
 📅 Agenda de hoje
-- Nenhum evento no Google Calendar hoje (o próprio Google mandou aviso: "você não tem eventos programados para hoje")
-- 07:00–08:30: Unha gel (compromisso pessoal, do arquivo de compromissos de hoje)
+- Sem eventos marcados no Google Calendar
+- Arquivo de compromissos do Sistema da Clínica tá atualizado (sincronizado 09:53), mas também sem compromissos listados
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum e-mail de pessoa real chegou hoje. Só newsletter, promoção e notificação automática (AliExpress, Vercel, LinkedIn, Decathlon, Copart, Booking, etc.)
+- Nenhum e-mail de pessoa de verdade pendente hoje — as 15 não lidas são tudo promoção/automático (Higgsfield, Azul, Ulta, Zap/Viva Real, Indeed, LinkedIn, Skool, Pinterest, Substack, boleto automático da Elite Resíduos via Omie)
 
 🟢 Ativo agora
-- Carrossel automático: rodando sozinho, gera 7 carrosséis por dia, 5 posts nos horários fixos
-- Prospecção HOF: pegando 20 clínicas por dia com WhatsApp direto no CRM
-- Escritório virtual da clínica: no ar, vigia a cada 5 min, falta só a Fase 2
-- Régua de automação do CRM da Harmo: ligada e rodando
+- Aceleração Clínica 4D: método oficial da consultoria, 4 fases (Demanda, Atendimento, Domínio, Retenção)
+- Carrossel automático: sistema gerando 7 carrosséis/dia, publicando 5 posts/dia desde 19/10
+- Playbook de e-mail automático: no ar desde 21/09 via Resend, sequência rodando
+- Escritório virtual da clínica: no ar desde 26/11, vigiando a operação a cada 5 min
+- Prospecção HOF: rodando 20 clínicas/dia com WhatsApp direto no CRM
+- LP Sprint 30 dias: no ar puxando lead pro CRM
 
 ⏸️ Pausado
-- Follow-up automático via WhatsApp (Meta Cloud API): pausado desde julho
+- Follow-up automático via WhatsApp (Meta Cloud API): pausado desde 28/07
+- Projeto Teste de prospecção no Instagram: só tá achando lead, envio automático desligado desde 26/10
 
 ⚠️ Precisa de você
-- Campanha de Meta Ads via API: travada esperando o token (.meta-ads.env)
-- IA no direct do Instagram da Linda: falta subir a migration 123 e configurar o webhook
-- Rebrand pra "Clínicas de Alto Voo": escopo (visual, onde aplicar) ainda em aberto
-- Relatório CEO diário/semanal: foi pedido em outubro e ainda não foi construído
+- Campanha Meta Ads via API: esperando o token em ~/Daniel Torres/.meta-ads.env pra rodar
+- Relatório CEO diário/semanal: foi pedido em 19/10 e ainda não foi construído
+- Rebrand Clínicas de Alto Voo: escopo (onde aplicar, apelido curto) ainda em aberto
+- Pivot do perfil pra soluções de IA: decisão de sair do nicho HOF ainda em aberto
+- IA no direct do Instagram da Linda: falta rodar a migration 123 e configurar o webhook
+- Plano de Comissionamento Comercial e Transferência Kwid (tarefas do Painel acima)
