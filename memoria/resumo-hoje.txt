@@ -1,34 +1,28 @@
-DATA: 2026-12-20
+DATA: 2026-12-22
 
-STATUS — 20/12/2026 (domingo)
+STATUS — 22/12/2026
 
 📅 Agenda de hoje
-- Sem eventos marcados no Google Calendar
-- Arquivo de compromissos do Sistema da Clínica tá atualizado (sincronizado 09:53), mas também sem compromissos listados
+- 05h30 Devocional LGND
+- 09h às 16h Captação imóveis
+- Sistema da Clínica (Painel Daniel): arquivo de compromissos está atualizado e veio sem nenhum compromisso extra hoje
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum e-mail de pessoa de verdade pendente hoje — as 15 não lidas são tudo promoção/automático (Higgsfield, Azul, Ulta, Zap/Viva Real, Indeed, LinkedIn, Skool, Pinterest, Substack, boleto automático da Elite Resíduos via Omie)
+- Nenhum. Hoje só chegou automático e promoção (notificação de agenda, lojas, newsletters, LinkedIn, Vercel, Hostinger etc), nenhuma pessoa de verdade escreveu pra você.
 
 🟢 Ativo agora
-- Aceleração Clínica 4D: método oficial da consultoria, 4 fases (Demanda, Atendimento, Domínio, Retenção)
-- Carrossel automático: sistema gerando 7 carrosséis/dia, publicando 5 posts/dia desde 19/10
-- Playbook de e-mail automático: no ar desde 21/09 via Resend, sequência rodando
-- Escritório virtual da clínica: no ar desde 26/11, vigiando a operação a cada 5 min
-- Prospecção HOF: rodando 20 clínicas/dia com WhatsApp direto no CRM
-- LP Sprint 30 dias: no ar puxando lead pro CRM
+- Sistema da Clínica (portal Volo): rodando em produção. O CRM do painel (gamificação, permissão por ação) depende da migration SQL 114 que ainda falta colar no Supabase.
+- CRM Clínicas Jarvis: visual novo pronto na branch visual-jarvis, falta terminar o bloco de gamificação e juntar na main pra publicar.
+- Atende & Vende / Do WhatsApp a Consulta: vendido como solução pronta dentro do CRM, mas o botão "Sugerir resposta" com IA dentro do card do lead ainda não foi construído.
+- Escritório Virtual: no ar desde 26/11, vigia rodando a cada 5 min e Otávio mandando aviso às 7h e 15h. Último registro: Clara (IA do Instagram/WhatsApp da Linda) sem resposta desde 20/11 ainda não investigado, e falta a Fase 2 (ordem livre + ponte pro Claude Code no Mac).
 
 ⏸️ Pausado
-- Follow-up automático via WhatsApp (Meta Cloud API): pausado desde 28/07
-- Projeto Teste de prospecção no Instagram: só tá achando lead, envio automático desligado desde 26/10
+- Follow-up automático via WhatsApp (Meta Cloud API): parado desde 28/07, esperando você terminar a parte burocrática no Meta Business (verificação, app, templates).
 
 ⚠️ Precisa de você
-- Campanha Meta Ads via API: esperando o token em ~/Daniel Torres/.meta-ads.env pra rodar
-- Relatório CEO diário/semanal: foi pedido em 19/10 e ainda não foi construído
-- Rebrand Clínicas de Alto Voo: escopo (onde aplicar, apelido curto) ainda em aberto
-- Pivot do perfil pra soluções de IA: decisão de sair do nicho HOF ainda em aberto
-- IA no direct do Instagram da Linda: falta rodar a migration 123 e configurar o webhook
-- Plano de Comissionamento Comercial e Transferência Kwid (tarefas do Painel acima)
+- Colar a migration SQL 114 no Supabase pra destravar o CRM do painel.
+- Plano de Comissionamento Comercial e Transferência Kwid seguem pendentes no Painel Daniel.
