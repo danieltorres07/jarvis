@@ -1,9 +1,9 @@
-DATA: 2026-12-23
+DATA: 2026-12-24
 
-STATUS — 23/12/2026
+STATUS — 24/12/2026
 
 📅 Agenda de hoje
-- Google Calendar: sem nenhum evento marcado hoje (o próprio Google Agenda confirmou por e-mail).
+- Google Calendar: sem nenhum evento marcado hoje.
 - Sistema da Clínica (Painel Daniel): arquivo de compromissos está atualizado e veio sem nenhum compromisso extra hoje.
 
 ✅ Tarefas pendentes (Painel Daniel)
@@ -11,7 +11,7 @@ STATUS — 23/12/2026
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum. Hoje só chegou automático e promoção (notificação de agenda, Daz3D, Google Business Profile, Shopee, AliExpress, Cifra Club, Viva Real, ChatGPT, Envato, Indeed, Spotify, boleto automático da Elite Resíduos, YOUZE, Pinterest, Google, convite de evento, e-mail de marketing da produtosquevendem.com.br, tynk, Copart, Nomad, LinkedIn, Claude, boletos da AllCare). Nenhuma pessoa de verdade escreveu pra você.
+- Nenhum. Hoje só chegou automático e promoção (Drogaria Araujo, Daz 3D, CryptoTab, AliExpress, Ulta Beauty, LATAM Pass, Human Academy, ConnectMiles, Rede, Webmotors, Pinterest, Copart, ALL Accor, BDMG, Motion Array, Templately, Apple, HeyGen, LinkedIn, Shopee, GGPoker). Nenhuma pessoa de verdade escreveu pra você.
 
 🟢 Ativo agora
 - Sistema da Clínica (portal Volo): rodando em produção. O CRM do painel (gamificação, permissão por ação) ainda depende da migration SQL 114 que falta colar no Supabase.
