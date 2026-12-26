@@ -1,23 +1,23 @@
-DATA: 2026-12-25
+DATA: 2026-12-26
 
-STATUS — 25/12/2026
+STATUS — 26/12/2026
 
 📅 Agenda de hoje
-- Google Calendar: sem nenhum evento marcado hoje (confirmado pelo aviso automático do próprio Google Agenda).
-- Sistema da Clínica (Painel Daniel): arquivo de compromissos está atualizado e veio sem nenhum compromisso extra hoje.
+- Google Calendar: nenhum evento marcado hoje.
+- Sistema da Clínica (Painel Daniel): arquivo de compromissos atualizado, veio sem nenhum compromisso extra.
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum. Hoje só chegou automático e promoção (Daz 3D, AliExpress, Ulta Beauty, Vivo, CEMIG fatura online, LinkedIn vaga, Beeble, Pinterest, Midea Store, Skool digest, e-mail de marketing da produtosquevendem.com.br, Casio). Nenhuma pessoa de verdade escreveu pra você.
+- Nenhum. Só chegou automático e promoção (Drogaria Araujo, notificação do Google Agenda, Daz 3D, CryptoTab, AliExpress, Indeed, Skool, Vivo, LinkedIn vagas, Pinterest, Abacus AI). Nenhuma pessoa de verdade escreveu pra você.
 
 🟢 Ativo agora
 - Sistema da Clínica (portal Volo): rodando em produção. O CRM do painel (gamificação, permissão por ação) ainda depende da migration SQL 114 que falta colar no Supabase.
 - CRM Clínicas JARVIS: visual novo pronto na branch visual-jarvis, falta terminar o bloco de gamificação e juntar na main pra publicar.
 - Escritório Virtual: no ar desde 26/11, vigia rodando a cada 5 min e Otávio mandando aviso às 7h e 15h. Falta a Fase 2 (ordem livre + ponte pro Claude Code no Mac).
-- Direct do Instagram da Linda + IA: construído, esperando a Meta aprovar o App Review enviado em 24/11 (instagram_manage_messages + instagram_basic).
+- Direct do Instagram da Linda + IA: construído, esperando a Meta aprovar o App Review enviado em 24/11.
 - Resposta automática no WhatsApp da Harmo (8054): em teste, seguindo o plano de passar pra sombra antes de ligar de vez.
 
 ⏸️ Pausado
