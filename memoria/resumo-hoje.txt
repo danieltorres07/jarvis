@@ -1,9 +1,9 @@
-DATA: 2026-12-28
+DATA: 2026-12-29
 
-STATUS — 28/12/2026
+STATUS — 29/12/2026
 
 📅 Agenda de hoje
-- Google Calendar: nenhum evento marcado hoje (confirmado também pela notificação automática do próprio Google Agenda).
+- 05:30 Devocional LGND (evento recorrente, Google Calendar).
 - Sistema da Clínica (Painel Daniel): arquivo atualizado pra hoje, veio sem compromisso extra.
 
 ✅ Tarefas pendentes (Painel Daniel)
@@ -11,7 +11,7 @@ STATUS — 28/12/2026
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum. Só chegou automático e promoção (notificação do Google Agenda, Daz 3D, Casio, AliExpress, Viva Real, Zap Imóveis, Skool, Clib Eventos, Drogaria Araujo). Nenhuma pessoa de verdade escreveu pra você hoje.
+- Nenhum. Só chegou automático e promoção (notificação do Google Agenda, Daz 3D, CryptoTab, Decathlon, ConnectMiles, Webmotors, Indeed, Casio, Spotify, AliExpress, LinkedIn, Elementor, YOUZE, Cifra Club, GGPoker). Nenhuma pessoa de verdade escreveu pra você hoje.
 
 🟢 Ativo agora
 - Sistema da Clínica (portal Volo): rodando em produção. CRM do painel (gamificação, permissão por ação) ainda depende da migration SQL 114 que falta colar no Supabase.
