@@ -1,29 +1,29 @@
-DATA: 2026-12-31
+DATA: 2027-01-01
 
-STATUS — 31/12/2026
+STATUS — 01/01/2027
 
 📅 Agenda de hoje
-- Agenda do Google vazia, sem compromisso marcado hoje
-- Arquivo de compromissos do Sistema da Clínica está atualizado (data bate com hoje), mas também não tem nada agendado lá
+- Nenhum compromisso no Google Calendar pra hoje (o próprio Google mandou e-mail essa manhã confirmando: zero evento marcado).
+- O arquivo de compromissos do Sistema da Clínica também não trouxe nada pra hoje.
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Nenhum. Os e-mails não lidos de hoje são tudo automático ou promoção (Google Agenda, Daz 3D, Google conta, Decathlon, Viva Real, Sem Parar, Webmotors, Rede, LinkedIn vagas, Midea Store, Pinterest). Ninguém escreveu pra você direto.
+- Não tem nenhum e-mail de pessoa real pendente hoje. Só chegou coisa automática: newsletter, alerta de vaga, promoção, aviso do Google Agenda.
 
 🟢 Ativo agora
-- Sistema da Clínica / Portal Volo (CRM): rodando, parte 2 do CRM no ar (atendimento, tarefas, conquistas), mas depende de você colar a migration 114 no Supabase pra destravar essas telas
-- Carrossel automático: gerando e publicando sozinho (7 por dia, você aprova 5, 5 posts saem por dia nos horários fixos)
-- Perfil do Instagram: desde 24/11 saiu do nicho só de clínica/HOF e passou a falar com empresas em geral que vendem (serviço ou produto)
-- Escritório virtual: no ar desde 26/11, Otávio e Clara rodando, só falta a Fase 2 (ordem livre + ponte com o Claude Code do Mac)
+- Sistema da Clínica (portal Volo): no ar, CRM rodando com os funis Novos Leads e Leads Prospecção.
+- Carrossel automático e playbook de e-mail: seguem rodando sozinhos.
+- Escritório virtual: no ar, falta a Fase 2.
 
 ⏸️ Pausado
-- Follow-up automático via WhatsApp (Meta Cloud API): parado desde 28/07, você ia verificar a burocracia da Meta (Business Verification, templates) e não retomou. Nada foi codado do lado do portal ainda
-- Relatório CEO diário/semanal: pedido por você em 19/10, nunca chegou a ser construído
+- Follow-up automático via WhatsApp (Meta Cloud API): pausado desde 28/07/2026.
 
 ⚠️ Precisa de você
-- Colar a migration 114 no Supabase (destrava a parte 2 do CRM)
-- Otávio sinalizou em 26/11: Clara sem resposta registrada desde 20/11, e um anúncio com 13 conversas gerou só 1 lead. Ainda não foi investigado
-- As 2 tarefas do Painel Daniel: Plano de Comissionamento Comercial e Transferência Kwid
+- Migration 114 do portal ainda precisa ser colada no Supabase pra destravar a gamificação do CRM.
+- Token do Meta Ads sem permissão de leads_retrieval: os leads do formulário ficam presos na Central de Leads da Meta até você regenerar o token.
+- Rebrand Clínicas de Alto Vôo: escopo das "fases do voo" ainda em aberto, você disse que ia decidir depois.
+
+Nota: esses três últimos itens são o último registro que tenho na memória (boa parte de outubro/novembro de 2026). Não sei se já foram resolvidos depois disso.
