@@ -1,21 +1,21 @@
-DATA: 2027-01-01
+DATA: 2027-01-02
 
-STATUS — 01/01/2027
+STATUS — 02/01/2027
 
 📅 Agenda de hoje
-- Nenhum compromisso no Google Calendar pra hoje (o próprio Google mandou e-mail essa manhã confirmando: zero evento marcado).
-- O arquivo de compromissos do Sistema da Clínica também não trouxe nada pra hoje.
+- Nenhum compromisso no Google Calendar pra hoje (o próprio Google mandou e-mail de manhã confirmando: zero evento marcado).
+- O arquivo de compromissos do Sistema da Clínica também não trouxe nada pra hoje (campo "compromissos" veio vazio, arquivo atualizado hoje cedo).
 
 ✅ Tarefas pendentes (Painel Daniel)
 - Plano de Comissionamento Comercial
 - Transferência Kwid
 
 📧 E-mails que precisam de você
-- Não tem nenhum e-mail de pessoa real pendente hoje. Só chegou coisa automática: newsletter, alerta de vaga, promoção, aviso do Google Agenda.
+- Não tem nenhum e-mail de pessoa real pendente hoje. Só chegou coisa automática: aviso do Google Agenda, fatura do Google Workspace, newsletter, alerta de vaga, promoção.
 
 🟢 Ativo agora
-- Sistema da Clínica (portal Volo): no ar, CRM rodando com os funis Novos Leads e Leads Prospecção.
-- Carrossel automático e playbook de e-mail: seguem rodando sozinhos.
+- Sistema da Clínica (portal Volo): CRM no ar, funis Novos Leads e Leads Prospecção rodando.
+- Carrossel automático e playbook de e-mail: continuam rodando sozinhos.
 - Escritório virtual: no ar, falta a Fase 2.
 
 ⏸️ Pausado
@@ -23,7 +23,7 @@ STATUS — 01/01/2027
 
 ⚠️ Precisa de você
 - Migration 114 do portal ainda precisa ser colada no Supabase pra destravar a gamificação do CRM.
-- Token do Meta Ads sem permissão de leads_retrieval: os leads do formulário ficam presos na Central de Leads da Meta até você regenerar o token.
-- Rebrand Clínicas de Alto Vôo: escopo das "fases do voo" ainda em aberto, você disse que ia decidir depois.
+- Token do Meta Ads sem permissão de leads_retrieval: os leads do formulário ficam presos na Central de Leads da Meta até regenerar o token.
+- Rebrand Clínicas de Alto Vôo: escopo das "fases do voo" ainda em aberto.
 
-Nota: esses três últimos itens são o último registro que tenho na memória (boa parte de outubro/novembro de 2026). Não sei se já foram resolvidos depois disso.
+Nota: os itens de Ativo/Pausado/Precisa de você são o último registro que tenho na memória (boa parte de outubro/novembro de 2026), igual no resumo de ontem. Não tenho como confirmar se já foram resolvidos depois disso.
